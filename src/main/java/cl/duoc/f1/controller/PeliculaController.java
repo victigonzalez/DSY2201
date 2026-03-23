@@ -16,7 +16,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 
 
 @RestController
-@RequestMapping("/microservicio/peliculas")
+@RequestMapping("/peliculas")
 public class PeliculaController {
 
     private final PeliculaService service;
